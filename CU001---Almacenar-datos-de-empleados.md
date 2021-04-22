@@ -1,7 +1,10 @@
 ### Almacenar datos de empleados
 ## Identificación 
-| Código | CU001 |
+| Campo | Información |
 |-------|--------------------|
-| Nombre | Ald |
-| Descripción | Almacenar datos de empleados. | 
-| Actor | Almacenar datos de empleados. | 
+| Nombre | Almacenar datos de empleados. |
+| Descripción | asd | 
+| Actor | Eliana Julieth Acosta Lozano | 
+| Requerimeinto base | CU001 | 
+| Precondiciones | Pide al usuario que digite sus datos. | 
+| Postcondiciones | Guarda los datos del usuario. | 
