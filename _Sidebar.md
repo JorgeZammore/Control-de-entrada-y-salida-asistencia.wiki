@@ -1,3 +1,3 @@
 #### Proyectos JEZM - Java
 *[Requerimientos](Requerimientos)
-*[Listados Caso de USo](Caso de USo)
+*[Listados Caso de Uso](Caso de Uso)
