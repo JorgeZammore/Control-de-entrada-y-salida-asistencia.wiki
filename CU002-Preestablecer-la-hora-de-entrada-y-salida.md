@@ -10,8 +10,8 @@
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU002 | 
 | Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
-| Postcondiciones | Guarda si se genera un retraso o una falla. | 
-| Mockup | Guarda los datos digitados por el usuario. | 
+| Postcondiciones | Guarda si se genera un retraso o una falla y los datos diligenciados. | 
+| Mockup | ![Almacenar Datos (1)](https://user-images.githubusercontent.com/79289713/118176621-43c1cb00-b3f7-11eb-93dd-1e62f7ede9d1.png) | 
 ## Flujo
 | Autor | Sistema |
 |-------|--------------------|
@@ -20,10 +20,10 @@
 | 3. Ingresar Identificación |  |
 | 4. Ingresar Sueldo Empleado |  |
 | 5. Ingresar Fecha de Registro |  |
-| 6. Ingresar Hora Ingreso |  |
-| 7. Ingresar Hora Salida |  |
-| 8. Dar clic en el botón "Registrar" | 9.Identificar que los campos no esten vacios |
-| 10. Se registro del empleado |  |
+| 6. Ingresar Hora Ingreso | 7. Indentificar si es un retraso o falla. |
+| 8. Ingresar Hora Salida |  |
+| 9. Dar clic en el botón "Registrar" | 10.Identificar que los campos no esten vacios |
+| 11. Se registro datos del empleado |  |
 ## Excepciones
 | Caso | Solución |
 |-------|--------------------|
