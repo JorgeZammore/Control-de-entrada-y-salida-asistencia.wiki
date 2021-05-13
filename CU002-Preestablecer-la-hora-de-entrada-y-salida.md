@@ -1,12 +1,29 @@
-### Almacenar datos de empleados
+### Preestablecer la hora de entrada y salida
 ## Identificación 
 | Campo | Información |
 |-------|--------------------|
 | Autor | Jorge Enrique Zambrano Moreno |
-| Nombre | Almacenar datos de empleados. |
-| Descripción | Ingresar la información requerida para poder realizar el programa de creación del personal con el que cuenta la empresa, pues cada campo es requerido, por lo que es necesario verificar que todos los datos estén llenos. | 
-| Datos entrada | Eliana Julieth Acosta Lozano |
+| Nombre | Preestablecer la hora de entrada y salida |
+| Descripción | Se tendra preestablecida una hora de entrada y de salida, despues de a ver pasado esa hora de entrada el empleado se le genara un retraso, pero después de a ver pasado los 5 minutos se le genera una falla y quedaran registrados. | 
+| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
+| Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
-| Requerimiento base | CU001 | 
-| Precondiciones | Pide al usuario que digite sus datos. | 
-| Postcondiciones | Guarda los datos del usuario. | 
+| Requerimiento base | CU002 | 
+| Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
+| Postcondiciones | Guarda si se genera un retraso o una falla. | 
+| Mockup | Guarda los datos digitados por el usuario. | 
+## Flujo
+| Autor | Sistema |
+|-------|--------------------|
+| 1. Ingresar Nombres |  |
+| 2. Ingresar Apellidos |  |
+| 3. Ingresar Identificación |  |
+| 4. Ingresar Sueldo Empleado |  |
+| 5. Ingresar Fecha de Registro |  |
+| 6. Ingresar Hora Ingreso |  |
+| 7. Ingresar Hora Salida |  |
+| 8. Dar clic en el botón "Registrar" | 9.Identificar que los campos no esten vacios |
+| 10. Se registro del empleado |  |
+## Excepciones
+| Caso | Solución |
+|-------|--------------------|
