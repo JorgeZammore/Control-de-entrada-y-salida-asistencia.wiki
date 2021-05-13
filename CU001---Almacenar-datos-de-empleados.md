@@ -5,6 +5,6 @@
 | Nombre | Almacenar datos de empleados. |
 | Descripción | asd | 
 | Actor | Eliana Julieth Acosta Lozano | 
-| Requerimeinto base | CU001 | 
+| Requerimiento base | CU001 | 
 | Precondiciones | Pide al usuario que digite sus datos. | 
 | Postcondiciones | Guarda los datos del usuario. | 
