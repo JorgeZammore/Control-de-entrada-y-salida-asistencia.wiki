@@ -5,7 +5,7 @@
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Almacenar datos de empleados. |
 | Descripción | Ingresar la información requerida para poder realizar el programa de creación del personal con el que cuenta la empresa, pues cada campo es requerido, por lo que es necesario verificar que todos los datos estén llenos, así mismo su botón "Registrar". | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
+| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, mes de registro. |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU001 | 
