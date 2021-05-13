@@ -15,4 +15,12 @@
 ## Flujo
 | Autor | Sistema |
 |-------|--------------------|
-| 1. Ingresar nombres |  |
+| 1. Ingresar Nombres |  |
+| 2. Ingresar Apellidos |  |
+| 3. Ingresar Identificación |  |
+| 4. Ingresar Sueldo Empleado |  |
+| 5. Ingresar Fecha de Registro |  |
+| 6. Ingresar Hora Ingreso |  |
+| 7. Ingresar Hora Salida |  |
+| 8. Dar clic en el botón "Registrar" | 9.Identificar que los campos no esten vacios |
+| 10. Se registro del empleado |  |
