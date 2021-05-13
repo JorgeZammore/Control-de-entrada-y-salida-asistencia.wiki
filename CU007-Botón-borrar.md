@@ -16,8 +16,8 @@
 | Autor | Sistema |
 |-------|--------------------|
 | 1. Dar clic en el botón "Borrar" | 2.Identificar que los campos no estén vacíos. |
-| 3. Dar clic en el botón "Si" para confirmar la borrar de datos. | 4. Borrar datos diligenciados |
-| 5. Dar clic en el botón "No" para rechazar la borrar de datos. | 6. Evita la borrar de datos |
+| 3. Dar clic en el botón "Si" para confirmar el borrar de datos. | 4. Borrar datos diligenciados |
+| 5. Dar clic en el botón "No" para rechazar el borrar de datos. | 6. Evita el borrar de datos |
 ## Excepciones
 | Caso | Solución |
 |-------|--------------------|
