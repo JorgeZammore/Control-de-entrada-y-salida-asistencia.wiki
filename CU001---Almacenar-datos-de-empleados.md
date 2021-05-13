@@ -2,7 +2,7 @@
 ## Identificación 
 | Campo | Información |
 |-------|--------------------|
-| Autor | Jorge Enrique Zamrano Moreno |
+| Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Almacenar datos de empleados. |
 | Descripción | asd | 
 | Actor | Eliana Julieth Acosta Lozano | 
