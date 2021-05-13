@@ -8,7 +8,7 @@
 | Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
-| Requerimiento base | CU002 | 
+| Requerimiento base | CU003 | 
 | Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
 | Postcondiciones | Guarda si se genera un retraso o una falla y los datos diligenciados. | 
 | Mockup | ![Almacenar Datos (2)](https://user-images.githubusercontent.com/79289713/118177874-e595e780-b3f8-11eb-98e1-a56cb98e8008.png) | 
