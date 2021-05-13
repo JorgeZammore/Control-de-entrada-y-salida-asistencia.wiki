@@ -24,3 +24,5 @@
 | 7. Ingresar Hora Salida |  |
 | 8. Dar clic en el botón "Registrar" | 9.Identificar que los campos no esten vacios |
 | 10. Se registro del empleado |  |
+## Excepciones
+| Caso | Solución |
