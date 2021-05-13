@@ -6,7 +6,7 @@
 | Nombre | Limpiar campos GUI |
 | Descripción | Establecer un botón, que permita ejecutar la acción de limpiar los campos de la GUI.  | 
 | Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
-| Datos salida | N/A |
+| Datos salida | Mensaje de comfirmación para la limpieza de datos |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU004 | 
 | Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
