@@ -29,3 +29,6 @@
 ## Excepciones
 | Caso | Solución |
 |-------|--------------------|
+| 10.Identificar que los campos no esten vacios  | |
+|   | 10.1 No hay datos para mostrar |
+|   | 10.2 Muestra un mensaje "_No se registraron todos los campos_" |
