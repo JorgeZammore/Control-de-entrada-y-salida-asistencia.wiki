@@ -1,0 +1,1 @@
+Registros realizados por los empleados.
