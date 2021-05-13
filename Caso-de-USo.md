@@ -1,7 +1,7 @@
 ### Listo general de casos de uso.
 | Código | Nombre corto | Descripción | Prioridad |
 |-----------------------|-----------------------------|-----------------------|--------------------|
-| [CU001](CU001---Almacenar-datos-de-empleados) | Almacenar datos de empleados. | Almacenar los datos del empleado donde este permita el control de entrada y salida de los empleados de una empresa. | Alta
+| [CU001](CU001---Almacenar-datos-de-empleados) | Almacenar datos de empleados. | Almacenar los datos del empleado donde este permita el control de entrada y salida de la empresa. | Alta
 | CU002 | Prestablecer la hora de entrada y salida. | Prestablecer la hora de entrada y salida, para registrar los retrasos y fallas que se puedan presentar. | Alta
 | CU003 | Prestablecer la hora de entrada y salida. | Debe existir un campo de texto que permita que el empleado justifique el motivo de su falla o retraso, este campo no debe ser obligatorio de llenar. | Media
 | CU004 | Limpiar campos GUI | El software debe contar con un botón, que permita ejecutar la acción de limpiar los campos de la GUI.  | Media
