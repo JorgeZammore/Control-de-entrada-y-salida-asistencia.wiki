@@ -7,4 +7,4 @@
 | [CU004](CU004-Limpiar-campos-GUI) | Limpiar campos GUI | El software debe contar con un botón, que permita ejecutar la acción de limpiar los campos de la GUI.  | Media
 | [CU005](CU005-Registros-realizados-por-los-empleados.) | Registros realizados por los empleados. | Muestre en pantalla los registros realizados por los empleados, donde visualice nombres y apellidos de los empleados, fecha de cada registro, hora de entrada y salida, y en caso tal muestre las fallas que este ha presentado.| Media
 | [CU006](CU006-Reportes-de-empleados) | Reportes de empleados. | Reportes donde se muestre los registros realizados previamente por los empleados, el reporte se deberá generar a través de un archivo plano. | Alta |
-| CU007 | Botón borrar. | Finalmente debe existir un botón que permita borrar simultáneamente los registros almacenados en el archivo plano | Baja
+| [CU007](CU007-Botón-borrar) | Botón borrar. | Finalmente debe existir un botón que permita borrar simultáneamente los registros almacenados en el archivo plano | Baja
