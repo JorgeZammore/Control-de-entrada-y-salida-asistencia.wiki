@@ -21,10 +21,11 @@
 | 4. Ingresar Sueldo Empleado |  |
 | 5. Ingresar Fecha de Registro |  |
 | 6. Ingresar Hora Ingreso |  |
-| 7. Ingresar Hora Salida |  |
-| 8. Dar clic en el botón "Registrar" | 9.Identificar que los campos no esten vacios |
-|  | 10. Indentificar si es un retraso o falla. |
-| 11. Se registro datos del empleado |  |
+| 7. Ingresar el motivo de falla o retraso (NO ES OBLIGATORIO) |  |
+| 8. Ingresar Hora Salida |  |
+| 9. Dar clic en el botón "Registrar" | 10.Identificar que los campos no esten vacios |
+|  | 11. Indentificar si es un retraso o falla. |
+| 12. Se registro datos del empleado |  |
 ## Excepciones
 | Caso | Solución |
 |-------|--------------------|
