@@ -5,7 +5,7 @@
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Reportes de empleados|
 | Descripción | Generar reporte donde se muestre los registros realizados previamente por los empleados  | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro, falla o retraso si tiene |
+| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida,  mes de registro, falla o retraso si tiene |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU006 | 
