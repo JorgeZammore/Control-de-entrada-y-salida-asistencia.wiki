@@ -6,7 +6,7 @@
 | Nombre | Botón borrar |
 | Descripción | Establecer un botón borrar, en el cual se borren todos los datos registrados de los empeados en el archivo plano.  | 
 | Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
-| Datos salida | Mensaje de comfirmación para borrar de datos |
+| Datos salida | Mensaje de confirmación para borrar de datos |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU007 | 
 | Precondiciones | N/A | 
