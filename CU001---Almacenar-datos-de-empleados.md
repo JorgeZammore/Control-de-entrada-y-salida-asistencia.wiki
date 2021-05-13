@@ -11,7 +11,7 @@
 | Requerimiento base | CU001 | 
 | Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
 | Postcondiciones | Guarda los datos digitados por el usuario. | 
-| Mockup | Guarda los datos digitados por el usuario. | 
+| Mockup | ![Almacenar Datos](https://user-images.githubusercontent.com/79289713/118175419-b16cf780-b3f5-11eb-8f9f-514551f2ec63.png) | 
 ## Flujo
 | Autor | Sistema |
 |-------|--------------------|
