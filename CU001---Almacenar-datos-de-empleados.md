@@ -12,7 +12,7 @@
 | Precondiciones | Pide al usuario que digite los datos mostrados en pantalla. | 
 | Postcondiciones | Guarda los datos digitados por el usuario. | 
 | Mockup | Guarda los datos digitados por el usuario. | 
-## Identificación 
-| Campo | Información |
+## Flujo
+| Autor | Sistema |
 |-------|--------------------|
-| Autor | Jorge Enrique Zambrano Moreno |
+| 1. Ingresar nombres |  |
