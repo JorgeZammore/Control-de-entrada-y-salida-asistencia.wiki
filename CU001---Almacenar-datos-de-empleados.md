@@ -26,3 +26,4 @@
 | 10. Se registro del empleado |  |
 ## Excepciones
 | Caso | Solución |
+|-------|--------------------|
