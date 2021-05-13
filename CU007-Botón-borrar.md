@@ -4,8 +4,8 @@
 |-------|--------------------|
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Botón borrar |
-| Descripción | Establecer un botón borrar, en el cual se borren todos los datos registrados de los empeados en el archivo plano.  | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida, fecha de registro. |
+| Descripción | Establecer un botón borrar, en el cual se borren todos los datos registrados de los empleados en el archivo plano.  | 
+| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida,  mes de registro. |
 | Datos salida | Mensaje de confirmación para borrar de datos |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU007 | 
