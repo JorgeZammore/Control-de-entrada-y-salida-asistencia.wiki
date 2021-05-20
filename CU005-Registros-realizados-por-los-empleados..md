@@ -5,7 +5,7 @@
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Registros realizados por los empleados. |
 | Descripción | Mostrar en pantalla los registros realizados por los empleados, se deben visualizar datos como nombres y apellidos de los empleados,  mes de registro, hora de entrada y salida, y en caso tal muestre las fallas que este ha presentado  | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida,  mes de registro, fallas si presenta el empleado |
+| Datos entrada | Nombres, apellidos, hora de ingreso y salida,  mes de registro, fallas si presenta el empleado |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU005 | 
