@@ -4,3 +4,5 @@
 *[Requerimientos](Requerimientos)
 
 *[Listado Caso-de-USo](Caso-de-USo)
+
+*[Diagrama-Caso-de-USo](Diagrama-Caso-de-USo)
