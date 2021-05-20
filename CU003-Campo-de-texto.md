@@ -5,7 +5,7 @@
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Campo de texto|
 | Descripción | Se tendra un campo de texto donde el empleado podra justificar su retraso o falla, no tiene que ser obligatorio. | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida,  mes de registro. |
+| Datos entrada | N/A |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU003 | 
