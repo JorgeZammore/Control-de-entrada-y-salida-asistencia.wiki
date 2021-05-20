@@ -6,3 +6,6 @@
 *[Listado Caso-de-USo](Caso-de-USo)
 
 *[Diagrama-Caso-de-USo](Diagrama-Caso-de-USo)
+
+*[Diagrama-Conceptos](Diagrama-Conceptos)
+
