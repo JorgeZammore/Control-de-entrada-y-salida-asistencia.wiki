@@ -5,7 +5,7 @@
 | Autor | Jorge Enrique Zambrano Moreno |
 | Nombre | Preestablecer la hora de entrada y salida |
 | Descripción | Se tendra preestablecida una hora de entrada y de salida, despues de a ver pasado esa hora de entrada el empleado se le genara un retraso, pero después de a ver pasado los 5 minutos se le genera una falla y quedaran registrados. | 
-| Datos entrada | Nombres, apellidos, identificación, sueldo del empleado, hora de ingreso y salida,  mes de registro. |
+| Datos entrada | Hora de ingreso y salida,  mes de registro. |
 | Datos salida | N/A |
 | Actor | Eliana Julieth Acosta Lozano | 
 | Requerimiento base | CU002 | 
