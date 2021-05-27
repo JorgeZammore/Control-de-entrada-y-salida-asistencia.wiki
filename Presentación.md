@@ -1,1 +1,1 @@
-fvfdv
+[Control entradasalida.pdf](https://github.com/JorgeZammore/Control-de-entrada-y-salida-asistencia/files/6557210/Control.entradasalida.pdf)
